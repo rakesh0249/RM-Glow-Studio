@@ -1,0 +1,451 @@
+.services-page {
+  min-height: 100vh;
+  background: #090807;
+  color: #fff;
+}
+
+/* HERO */
+
+.services-hero {
+  position: relative;
+  min-height: 58vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(212, 175, 55, 0.18),
+      transparent 30%
+    ),
+    linear-gradient(125deg, #090807, #21160b, #090807);
+}
+
+.services-hero-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+
+  border-radius: 50%;
+
+  background: rgba(212, 175, 55, 0.08);
+
+  filter: blur(90px);
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: min(800px, 90%);
+
+  text-align: center;
+}
+
+.services-hero-content > span {
+  color: #d4af37;
+
+  font-size: 11px;
+  letter-spacing: 5px;
+  font-weight: 600;
+}
+
+.services-hero-content h1 {
+  margin: 22px 0;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: clamp(50px, 7vw, 82px);
+
+  line-height: 1;
+
+  font-weight: 400;
+}
+
+.services-hero-content strong {
+  display: block;
+
+  font-weight: 400;
+
+  background: linear-gradient(
+    135deg,
+    #fff2a8,
+    #d4af37,
+    #a67c00
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+.services-hero-content p {
+  max-width: 560px;
+
+  margin: auto;
+
+  color: rgba(255, 255, 255, 0.58);
+
+  line-height: 1.8;
+
+  font-size: 14px;
+}
+
+/* SECTION */
+
+.services-section {
+  width: min(1150px, 90%);
+
+  margin: auto;
+
+  padding: 105px 0;
+}
+
+.services-heading {
+  max-width: 650px;
+
+  margin-bottom: 55px;
+}
+
+.services-heading > span {
+  color: #d4af37;
+
+  font-size: 10px;
+
+  letter-spacing: 4px;
+
+  font-weight: 600;
+}
+
+.services-heading h2 {
+  margin: 18px 0;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(42px, 5vw, 60px);
+
+  font-weight: 400;
+
+  line-height: 1.05;
+}
+
+.services-heading em {
+  color: #d4af37;
+
+  font-style: normal;
+}
+
+.services-heading p {
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+/* GRID */
+
+.services-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 22px;
+}
+
+/* CARD */
+
+.service-card {
+  position: relative;
+
+  padding: 34px;
+
+  min-height: 300px;
+
+  border-radius: 20px;
+
+  border: 1px solid rgba(212, 175, 55, 0.13);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  overflow: hidden;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+.service-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  right: -70px;
+  top: -70px;
+
+  border-radius: 50%;
+
+  background: rgba(212, 175, 55, 0.08);
+
+  filter: blur(20px);
+
+  transition: 0.4s;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(212, 175, 55, 0.4);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(212, 175, 55, 0.07),
+      rgba(255, 255, 255, 0.015)
+    );
+}
+
+.service-card:hover::before {
+  transform: scale(1.4);
+}
+
+.service-number {
+  position: absolute;
+
+  right: 25px;
+  top: 22px;
+
+  color: rgba(212, 175, 55, 0.25);
+
+  font-family: Georgia, serif;
+
+  font-size: 13px;
+
+  letter-spacing: 2px;
+}
+
+.service-icon {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #d4af37;
+
+  border: 1px solid rgba(212, 175, 55, 0.3);
+
+  margin-bottom: 25px;
+}
+
+.service-card h3 {
+  margin: 0 0 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: 25px;
+
+  font-weight: 400;
+
+  color: #f3e4ad;
+}
+
+.service-card p {
+  max-width: 450px;
+
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.48);
+
+  font-size: 13px;
+
+  line-height: 1.75;
+}
+
+.service-bottom {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-top: 30px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.service-bottom > span {
+  color: #d4af37;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+.service-bottom a {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-size: 12px;
+
+  transition: 0.3s;
+}
+
+.service-bottom a:hover {
+  color: #d4af37;
+
+  gap: 11px;
+}
+
+/* CTA */
+
+.services-cta {
+  padding: 110px 20px;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(212, 175, 55, 0.13),
+      transparent 45%
+    ),
+    #070605;
+}
+
+.services-cta span {
+  color: #d4af37;
+
+  font-size: 10px;
+
+  letter-spacing: 4px;
+}
+
+.services-cta h2 {
+  margin: 20px 0 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(44px, 6vw, 68px);
+
+  font-weight: 400;
+}
+
+.services-cta em {
+  color: #d4af37;
+
+  font-style: normal;
+}
+
+.services-cta p {
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 13px;
+
+  margin-bottom: 30px;
+}
+
+.services-cta a {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 14px 25px;
+
+  border-radius: 30px;
+
+  background: #d4af37;
+
+  color: #080706;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.services-cta a:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.18);
+}
+
+/* TABLET */
+
+@media (max-width: 750px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-section {
+    padding: 80px 0;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .services-hero {
+    min-height: 55vh;
+  }
+
+  .services-hero-content h1 {
+    font-size: 46px;
+  }
+
+  .services-hero-content p {
+    font-size: 13px;
+  }
+
+  .service-card {
+    padding: 27px;
+
+    min-height: 285px;
+  }
+
+  .service-card h3 {
+    font-size: 22px;
+  }
+
+  .service-bottom {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .services-heading h2 {
+    font-size: 42px;
+  }
+}
